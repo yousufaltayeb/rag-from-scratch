@@ -1,0 +1,21 @@
+[project]
+name = "rag-from-scratch"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "llama-cpp-python>=0.3.38",
+    "sentence-transformers>=6.3.0",
+    "torch>=2.16.0",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch" }
+llama-cpp-python = { index = "llama" }
+
+[[tool.uv.index]]
+name = "llama"
+url = "https://abetlen.github.io/llama-cpp-python/whl/cpu"
+
+[[tool.uv.index]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cpu"

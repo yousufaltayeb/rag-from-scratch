@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+models/
+data/chunks.json
+data/embeddings.npy

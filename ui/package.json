@@ -1,0 +1,11 @@
+{
+  "name": "rag-from-scratch-ui",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun main.ts"
+  },
+  "dependencies": {
+    "@opentui/core": "0.9.19"
+  }
+}
