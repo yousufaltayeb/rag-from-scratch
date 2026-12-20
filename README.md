@@ -1,10 +1,8 @@
 # RAG from scratch
 
-This app answers questions about one book. It finds the parts of the book that are most related to a question. Then it gives those parts to a small language model, which writes the answer.
+This project is part of [SAiR](https://github.com/SAIR-Org).
 
-The goal of the project is to learn how retrieval-augmented generation (RAG) works. For this reason, the project does not use a vector database, a ready-made text splitter, or a search API. All models run on your computer, and no API key is necessary.
-
-The included book is *The Adventures of Sherlock Holmes*, from Project Gutenberg.
+It is a small app that answers questions about *The Adventures of Sherlock Holmes*. It shows how retrieval-augmented generation (RAG) works, without a vector database or a ready-made search API. All models run on your computer.
 
 ## How it works
 
